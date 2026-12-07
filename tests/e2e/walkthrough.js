@@ -4,6 +4,8 @@
 // without a voice-over: browse, search, open a gathering, explore it, keep a private
 // note, and draft a suggestion to the shared record.
 const { expect } = require('@playwright/test');
+// The record count comes from the archive itself, so adding a gathering never breaks a test.
+const RECORDS = require('../../data/lyceum.json').inquiries.length;
 
 const RECORD = '2026-10-04-democracy';
 
@@ -56,7 +58,7 @@ async function tour(page, { phone = false } = {}) {
 
   // 1. The board
   await page.goto('/');
-  await expect(page.locator('#app a[href^="#/inquiry/"]')).toHaveCount(16);
+  await expect(page.locator('#app a[href^="#/inquiry/"]')).toHaveCount(RECORDS);
   await caption(page, 'Welcome to the Lyceum. Every card is one gathering of the circle.');
   await scrollBy(page, phone ? 1400 : 900);
   await caption(page, 'Scroll to browse them all, newest first.');

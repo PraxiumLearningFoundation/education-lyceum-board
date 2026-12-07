@@ -8292,6 +8292,560 @@
         "extractedOn": "2026-11-08",
         "reviewedBy": "Hezekiah Jenkins"
       }
+    },
+    {
+      "schemaVersion": 2,
+      "id": "2026-12-06-raising-children",
+      "date": "2026-12-06",
+      "inquiry": "How do we raise children as a community?",
+      "tags": [
+        "parenting",
+        "community",
+        "intergenerational",
+        "neighbors",
+        "mentorship",
+        "safety",
+        "citizenship"
+      ],
+      "status": "transcribed",
+      "meeting": {
+        "participants": 9,
+        "minorsPresent": 2,
+        "locations": [
+          "Canada",
+          "United States"
+        ],
+        "landAcknowledgement": "No formal land acknowledgement was given. The opening asked the circle to consider where it stands in time and space, its ancestors, its families and its children, before a round of gratitude.",
+        "agenda": [
+          "Welcome and norms: peers seeking commonalities, taking turns or raising hands, respect for differences.",
+          "Opening survey by link and QR code.",
+          "Opening and presence, as a round of gratitude.",
+          "Shared understanding round, run as updates since the last Lyceum.",
+          "Shared-world map, as a reminder that everyone lives on the same planet.",
+          "Open floor for topics, then a merge and a vote on the inquiry question.",
+          "Sequence of Inquiry: theories and concepts, application, sources of input, opportunities and challenges, way ahead.",
+          "Post-survey, with the link posted in the meeting chat.",
+          "Closing round of final thoughts and announcements for the new year."
+        ],
+        "surveyPre": [
+          "An opening survey by link or QR code, completed before the opening round.",
+          "Exact wording not recoverable: the questions were on screen and never read aloud."
+        ],
+        "surveyPost": [
+          "A post-survey completed before the closing round.",
+          "Exact wording not recoverable: the questions were on screen and never read aloud."
+        ],
+        "contextNotes": [
+          "The facilitator led the session at the regular host's request.",
+          "The recording appears to begin after the session opened; a time check near @29:40 counts about forty minutes in.",
+          "Most of the circle already knew one another, so the shared understanding round became an update round.",
+          "One participant joined during the shared understanding round.",
+          "Several participants shared a single screen and microphone.",
+          "Three questions came from the floor and were merged into one rather than voted down to one.",
+          "Two young participants took part; their contributions are recorded without names.",
+          "One participant's phone connection broke up briefly during the challenges discussion.",
+          "Announced at the close: the next Lyceum in January 2027, with more community offerings in the new year, including shinrin-yoku forest bathing and life coaching."
+        ]
+      },
+      "theories": [
+        {
+          "text": "Parenting has no manual; families lean on morals, culture, religion, faith and societal values.",
+          "at": "@17:56"
+        },
+        {
+          "text": "What counts as success for a child differs by family, generation and whoever does the raising.",
+          "at": "@18:21"
+        },
+        {
+          "text": "The merged inquiry framed child-raising as a shared communal responsibility, not a nuclear-family task.",
+          "at": "@26:45"
+        },
+        {
+          "text": "A neighbour can become a quasi-grandparent, reinforcing parents' values as an interested third party.",
+          "at": "@26:18"
+        },
+        {
+          "text": "Elders outside the parent role hold back unsolicited advice unless a child is in danger.",
+          "at": "@31:21"
+        },
+        {
+          "text": "Different parenting models are legitimate; accepting them keeps the door open for future requests.",
+          "at": "@32:48"
+        },
+        {
+          "text": "The same restraint applies in houses of worship and other multigenerational communal organisations.",
+          "at": "@32:21"
+        },
+        {
+          "text": "Chosen family acts as a kind of surrogacy, filling the role relatives once played.",
+          "at": "@35:31"
+        },
+        {
+          "text": "Extended relatives help children form identity by supporting what they enjoy doing.",
+          "at": "@36:48"
+        },
+        {
+          "text": "Stories from an elder's youth carry wisdom from one generation to the next.",
+          "at": "@40:49"
+        },
+        {
+          "text": "Screen dependence worries parents; it pulls children away from community that is not just online.",
+          "at": "@43:31"
+        },
+        {
+          "text": "A parent's own upbringing shapes their style; an often-absent parent can produce a hyper-involved one.",
+          "at": "@50:24"
+        },
+        {
+          "text": "A trusted personal recommendation can outweigh fifty anonymous answers in an online forum.",
+          "at": "@55:49"
+        },
+        {
+          "text": "In 1970s city neighbourhoods children went unchaperoned because adults along the way watched out.",
+          "at": "@1:03:42"
+        },
+        {
+          "text": "Older community life meant a connection with almost everyone passed on the street.",
+          "at": "@1:05:36"
+        },
+        {
+          "text": "Communal child-raising runs on trust built through relationships with parents before any correction.",
+          "at": "@1:13:30"
+        },
+        {
+          "text": "Children's freedom to move about depends on visible, trusted adults along the way.",
+          "at": "@1:03:42"
+        }
+      ],
+      "applications": [
+        {
+          "text": "Circle of Grandmothers, a First Nations group, hosts weekly online gatherings with elders.",
+          "at": "@46:53"
+        },
+        {
+          "text": "Its message, as relayed: what people need is more grandmothers in their lives.",
+          "at": "@47:30"
+        },
+        {
+          "text": "An older neighbour became a neighbourhood grandma, baking with children and hosting them weekly.",
+          "at": "@45:43"
+        },
+        {
+          "text": "Quasi-grandparent neighbours check gently with a child, such as asking about a missing helmet.",
+          "at": "@1:13:46"
+        },
+        {
+          "text": "Families from other countries ask established neighbours how the local public school system works.",
+          "at": "@49:32"
+        },
+        {
+          "text": "Children's athletics connect parents, including pediatricians who become informal sources of advice.",
+          "at": "@49:18"
+        },
+        {
+          "text": "Facebook groups crowdsource recommendations; a trusted neighbour knows which providers accept TRICARE.",
+          "at": "@52:08"
+        },
+        {
+          "text": "Children walked to school using a crosswalk staffed by a crossing guard.",
+          "at": "@59:19"
+        },
+        {
+          "text": "Children walked to school in a small group with neighbours once parents felt comfortable.",
+          "at": "@59:56"
+        },
+        {
+          "text": "Volksmarches are used to get children outdoors and away from long screen sessions.",
+          "at": "@43:19"
+        },
+        {
+          "text": "Communities build citizenship through volunteering at community gardens and local shelters.",
+          "at": "@54:44"
+        },
+        {
+          "text": "Neighbours on a few surrounding streets already talk regularly about raising their children.",
+          "at": "@1:06:04"
+        },
+        {
+          "text": "Parents can model the norm first by inviting neighbours to report on their own children.",
+          "at": "@1:09:29"
+        },
+        {
+          "text": "A simple text to the parent, rather than a call, discharges the neighbour's duty without intrusion.",
+          "at": "@1:15:28"
+        },
+        {
+          "text": "Proposed formats for sharing parenting experience include a website curriculum, forum, app or advice line.",
+          "at": "@39:13"
+        }
+      ],
+      "sources": [
+        {
+          "text": "A shared blueprint of what worked across generations, for first-time and younger parents.",
+          "at": "@19:19"
+        },
+        {
+          "text": "An optional outline for newer parents, there when wanted and ignorable when not.",
+          "at": "@34:35"
+        },
+        {
+          "text": "A companion resource written from the children's point of view, such as when to change schools.",
+          "at": "@34:48"
+        },
+        {
+          "text": "Local practical knowledge for families moving in: good daycare, go-to resources, carpooling.",
+          "at": "@37:58"
+        },
+        {
+          "text": "A delivery channel on Praxium: website page, curriculum, bulletin or discussion forum.",
+          "at": "@38:42"
+        },
+        {
+          "text": "Possibly an app or advice line where new parents can put questions.",
+          "at": "@39:13"
+        },
+        {
+          "text": "Experience passed between generations named as the main source input the circle relies on.",
+          "at": "@50:03"
+        },
+        {
+          "text": "Trusted personal recommendations, weighed against dozens of anonymous answers from online groups.",
+          "at": "@52:23"
+        },
+        {
+          "text": "Professionals met through ordinary parent networks, such as pediatricians, as approachable advisers.",
+          "at": "@49:18"
+        },
+        {
+          "text": "More elders in children's lives: spaces for grandmother figures to share love and wisdom.",
+          "at": "@47:30"
+        },
+        {
+          "text": "Stories from many communities on raising contributing citizens, gathered for families lacking extended relatives.",
+          "at": "@54:55"
+        },
+        {
+          "text": "A way to disseminate the circle's findings to people outside the Lyceum seeking help.",
+          "at": "@1:01:38"
+        },
+        {
+          "text": "Volunteer neighbours willing to act as role models of communal caregiving, found by survey.",
+          "at": "@1:10:23"
+        },
+        {
+          "text": "Volunteers to take the inquiry forward and help coordinate future offerings.",
+          "at": "@1:19:26"
+        },
+        {
+          "text": "A need for one shared home for parenting knowledge; blueprint, outline, forum and Codex all point there.",
+          "at": "@19:19"
+        },
+        {
+          "text": "A need for vetted local knowledge from trusted people, not anonymous crowd answers.",
+          "at": "@52:23"
+        },
+        {
+          "text": "A need for elder presence where families lack grandparents or extended relatives nearby.",
+          "at": "@55:10"
+        },
+        {
+          "text": "An ask for explicit parent consent so neighbours know when speaking up is welcome.",
+          "at": "@1:09:29"
+        }
+      ],
+      "policies": [
+        {
+          "text": "The 1800s American town survey, cited as an origin of the Lyceum, mapped community resources.",
+          "at": "@1:10:11"
+        },
+        {
+          "text": "The Praxium codex: values for citizenship in a globalized community, built since the founding.",
+          "at": "@53:39"
+        },
+        {
+          "text": "Codex values cited: connection, open minds and hearts, and living with truth.",
+          "at": "@54:11"
+        },
+        {
+          "text": "The Lyceum archive, searchable by topic, proposed as a contributor to the codex.",
+          "at": "@54:11"
+        },
+        {
+          "text": "Facebook groups as the default crowd-sourced route for local recommendations.",
+          "at": "@52:02"
+        },
+        {
+          "text": "TRICARE acceptance cited as the kind of detail only a trusted local contact supplies.",
+          "at": "@52:08"
+        },
+        {
+          "text": "Shinrin-yoku (forest bathing) sessions run as a community offering, continuing into the new year.",
+          "at": "@9:03"
+        },
+        {
+          "text": "Stated doctrine: any neighbourhood watch over children must be parents-driven.",
+          "at": "@1:13:56"
+        },
+        {
+          "text": "A known household rule, such as a helmet requirement, may create a duty to act.",
+          "at": "@1:08:09"
+        },
+        {
+          "text": "Historical episode: 1970s city streets where shopkeepers and crossing guards watched over children.",
+          "at": "@1:03:52"
+        }
+      ],
+      "opportunities": [
+        {
+          "text": "New young couples in the neighbourhood already seek advice from experienced parents nearby.",
+          "at": "@34:02"
+        },
+        {
+          "text": "Formats floated range from a website page or curriculum to a forum, app or advice line.",
+          "at": "@39:04"
+        },
+        {
+          "text": "An older neighbour acting as a neighbourhood grandparent pours life into local children.",
+          "at": "@45:59"
+        },
+        {
+          "text": "Children's sports connect parents to others, including pediatricians, for informal advice.",
+          "at": "@49:18"
+        },
+        {
+          "text": "Trusted friends who arrived earlier save newcomers time on homes and family doctors.",
+          "at": "@51:47"
+        },
+        {
+          "text": "The Praxium codex could become a public, searchable archive of community parenting stories.",
+          "at": "@54:26"
+        },
+        {
+          "text": "A neighbourhood gathering at a clubhouse could set what community parents want.",
+          "at": "@1:06:29"
+        },
+        {
+          "text": "Inviting neighbours to flag your own child first defuses offence and invites reciprocity.",
+          "at": "@1:13:06"
+        },
+        {
+          "text": "Starting with one street of about 30 houses makes a neighbourhood agreement manageable.",
+          "at": "@1:14:41"
+        },
+        {
+          "text": "Shared phone numbers allow a light-touch text to a parent instead of a confrontation.",
+          "at": "@1:15:28"
+        },
+        {
+          "text": "The new year brings more Praxium offerings, including shinrin-yoku and life coaching.",
+          "at": "@1:19:44"
+        }
+      ],
+      "challenges": [
+        {
+          "text": "Neighbourly structures for helping one another appear to be fading in some places.",
+          "at": "@22:57"
+        },
+        {
+          "text": "Working parents struggle to raise children while also volunteering and engaging locally.",
+          "at": "@26:55"
+        },
+        {
+          "text": "Pushy advice can close the door to being asked for help later.",
+          "at": "@32:48"
+        },
+        {
+          "text": "Helping children find things to do beyond screens is a common parental anxiety.",
+          "at": "@41:18"
+        },
+        {
+          "text": "Work and service obligations take parents away for weeks at a time.",
+          "at": "@50:55"
+        },
+        {
+          "text": "Crowdsourced online advice from strangers competes with fewer, better-tailored trusted recommendations.",
+          "at": "@52:02"
+        },
+        {
+          "text": "Newcomers with no local contacts must work everything out alone; access to help is unequal.",
+          "at": "@52:46"
+        },
+        {
+          "text": "Many families lack grandparents or extended relatives nearby to share the load.",
+          "at": "@55:10"
+        },
+        {
+          "text": "Parents who do not reach out stay closed off, and reaching them risks overstepping.",
+          "at": "@56:52"
+        },
+        {
+          "text": "A young participant named safety: not every child can move around their community freely.",
+          "at": "@58:07"
+        },
+        {
+          "text": "Unreliable school buses turned ordinary mornings into emergencies.",
+          "at": "@58:40"
+        },
+        {
+          "text": "Adults today hesitate to step in when another family's child misbehaves.",
+          "at": "@1:03:57"
+        },
+        {
+          "text": "Well-meant correction of another's child can draw an angry parent's rebuke.",
+          "at": "@1:10:46"
+        },
+        {
+          "text": "Any initiative should be parent-driven, which limits what neighbours and elders can lead.",
+          "at": "@1:12:17"
+        },
+        {
+          "text": "Scale strains informal agreements: a neighbourhood may run to some 900 houses.",
+          "at": "@1:14:17"
+        },
+        {
+          "text": "Restraint and duty pull against each other: unsolicited advice offends, yet silence leaves children exposed.",
+          "at": "@1:08:09"
+        },
+        {
+          "text": "Parents' time is scarce; work and service absences leave gaps others must help fill.",
+          "at": "@26:55"
+        }
+      ],
+      "quote": "So there was, you know, there's a whole lot of people looking out for you.",
+      "quoteAt": "@1:04:21",
+      "callToAction": "The facilitator challenged the circle to carry the inquiry forward as a community, noting the session would be recorded and published, but no individual took ownership; the way ahead was left with the whole circle. Several directions were put on the table. One participant proposed a Codex within the public archive, searchable by topic like the Lyceum, collecting stories of how communities help raise children and build citizenship, for families without grandparents or extended relatives nearby. The same participant proposed reviving the town survey, a nineteenth-century practice of mapping a community's resources, to find neighbors willing to act as trusted role models of communal caregiving, starting in participants' own neighborhoods. The circle agreed the effort should be parent-driven: parents model it first by inviting neighbors to text or call when they see their child doing something unsafe, which tends to invite the same offer back. Another participant suggested starting small, one street of about 30 houses rather than a neighborhood of some 900, and growing toward an agreed arrangement among neighbors, unwritten unless it grows large enough to need a shared contact list, and asked whether a deliberate neighborhood gathering to discuss community norms would be welcomed. A question about reaching families outside the Lyceum was folded into the way ahead as the main challenge to overcome. Volunteers were invited to help coordinate, and the next Lyceum was set for January 2027.",
+      "storyboard": {
+        "logline": "A circle of nine, two of them young participants, merged three questions from the floor into one - how do we raise children as a community? - and worked from unsolicited advice and chosen family toward a neighbor-to-neighbor compact that parents model first.",
+        "arcNotes": "The session opened gently, with a gratitude round and an update round among people who mostly knew one another. The inquiry came from the floor in three pieces: a call for a blueprint to share what has worked for parents, a young participant's question about when to change schools, and a question about small actions that improve a community. Rather than choose, the circle took a suggestion that all three were one larger question, and agreed it in a single wording. The theories opened on restraint - offering no unsolicited advice unless a child is in danger - and moved to neighbors who are asked for advice, chosen family, and stories passed between generations, with screen time as a recurring worry. Application and sources turned on trust: a neighborhood grandmother figure, an online Circle of Grandmothers, and the contrast between one trusted recommendation and fifty strangers online. The challenges sharpened into parents who never reach out, children's safety, and the loss of a world where every adult on the street watched out for every child. The way ahead returned to restraint in a new form: a compact among parents, modeled first by the parent inviting a neighbor to speak up, possibly gathered through a revived town survey and shared through a Codex. It closed with a song from a young participant.",
+        "beats": [
+          {
+            "n": 1,
+            "title": "Welcome, norms and opening survey",
+            "timeRange": "@0:00 - @3:45",
+            "summary": "The facilitator welcomes the circle, reads the norms of peers seeking commonalities, and opens the survey by link and QR code.",
+            "pullQuote": "",
+            "slideHint": "Welcome slide, then norms and agenda with the survey QR code."
+          },
+          {
+            "n": 2,
+            "title": "Opening and presence",
+            "timeRange": "@3:48 - @7:36",
+            "summary": "A gratitude round: for leading the circle, for time with loved ones, and for time between Lyceums.",
+            "pullQuote": "",
+            "slideHint": "Opening and presence slide inviting reflection on ancestors, family and children."
+          },
+          {
+            "n": 3,
+            "title": "Shared understanding as updates",
+            "timeRange": "@7:37 - @15:10",
+            "summary": "Updates replace introductions. Themes surface of new learning, calling the world home, and a season of transition. One participant joins late.",
+            "pullQuote": "",
+            "slideHint": "Shared understanding slide: name, what is new, what home means."
+          },
+          {
+            "n": 4,
+            "title": "Shared world and the sequence ahead",
+            "timeRange": "@15:11 - @17:36",
+            "summary": "A world map reminds the circle it shares one planet; the facilitator walks through the Sequence of Inquiry to come.",
+            "pullQuote": "",
+            "slideHint": "World map, then the Sequence of Inquiry overview."
+          },
+          {
+            "n": 5,
+            "title": "Three questions from the floor",
+            "timeRange": "@17:36 - @23:42",
+            "summary": "A call for a shared parenting blueprint, a young participant asking how to know when to change schools, and a question about small actions that help a community.",
+            "pullQuote": "there's no blue book, right?",
+            "slideHint": "Inquiry slide listing the three candidate questions as typed live."
+          },
+          {
+            "n": 6,
+            "title": "One larger question",
+            "timeRange": "@23:42 - @29:39",
+            "summary": "One participant argues the three are one larger inquiry; raising children as a shared communal responsibility ties them together, and the merged wording is agreed.",
+            "pullQuote": "How do we raise children as a community?",
+            "slideHint": "Inquiry slide with a fourth, merged question added and selected."
+          },
+          {
+            "n": 7,
+            "title": "Restraint and being asked",
+            "timeRange": "@29:40 - @35:13",
+            "summary": "One participant's rule: no unsolicited advice unless a child is in danger. Another participant describes being asked by younger neighbors and floats an outline for newer parents.",
+            "pullQuote": "It's never your way or the highway.",
+            "slideHint": "Theories and concepts slide with the inquiry at the top."
+          },
+          {
+            "n": 8,
+            "title": "Chosen family and a clarifying question",
+            "timeRange": "@35:14 - @39:43",
+            "summary": "Neighbor mentorship is named as chosen family; a young participant likes relatives walking alongside daily life. A clarifying question asks whether the idea is a manual, newsletter, forum or app.",
+            "pullQuote": "",
+            "slideHint": "Theories and concepts slide, notes added for chosen family."
+          },
+          {
+            "n": 9,
+            "title": "Stories across generations",
+            "timeRange": "@39:44 - @43:55",
+            "summary": "Asked for a lesson from older generations, a young participant recalls stories of childhoods without television. Limiting screen time is framed as building community beyond the online.",
+            "pullQuote": "",
+            "slideHint": "Theories and concepts slide, notes on stories and screens."
+          },
+          {
+            "n": 10,
+            "title": "Application: elders who pour life in",
+            "timeRange": "@43:55 - @48:12",
+            "summary": "A neighbor has become a grandmother figure to local children; a First Nations Circle of Grandmothers offers elder connection online to those without it.",
+            "pullQuote": "what we need is more grandmothers in our lives",
+            "slideHint": "Application slide."
+          },
+          {
+            "n": 11,
+            "title": "Sources: trust over crowds",
+            "timeRange": "@48:13 - @56:10",
+            "summary": "Lived experience between generations is the main source. One trusted recommendation is weighed against fifty strangers online, and a public Codex of community stories is proposed.",
+            "pullQuote": "",
+            "slideHint": "Sources of input slide: books, resources, people who have been through it."
+          },
+          {
+            "n": 12,
+            "title": "Challenges: reach and safety",
+            "timeRange": "@56:11 - @1:01:26",
+            "summary": "Parents who never reach out are hard to help without overstepping. A young participant names safety, and older participants recall children moving freely with adults watching.",
+            "pullQuote": "",
+            "slideHint": "Opportunities and challenges slide."
+          },
+          {
+            "n": 13,
+            "title": "When the community enforced the rules",
+            "timeRange": "@1:01:27 - @1:08:55",
+            "summary": "How to reach families beyond the Lyceum is raised. Memories of community discipline lead to asking whether neighbors should deliberately agree norms, and whether a duty to act remains.",
+            "pullQuote": "In 2026, I wouldn't recommend smacking another person's child for not wearing a helmet.",
+            "slideHint": "Opportunities and challenges slide, notes on dissemination and norms."
+          },
+          {
+            "n": 14,
+            "title": "Way ahead: a compact parents model first",
+            "timeRange": "@1:08:56 - @1:16:20",
+            "summary": "Offer first: ask neighbors to text if they see your child unsafe. A revived town survey, parent-driven, starting small and growing street by street.",
+            "pullQuote": "If you see my child riding on a bike without a helmet, I want you to give me a call, because he needs to get tuned up.",
+            "slideHint": "Way ahead and call to action slide."
+          },
+          {
+            "n": 15,
+            "title": "Post-survey and closing",
+            "timeRange": "@1:16:21 - @1:20:38",
+            "summary": "The post-survey link goes into the chat. A young participant sings, the next Lyceum is set for January 2027, and the circle is thanked for its multi-generational perspectives.",
+            "pullQuote": "",
+            "slideHint": "Post-survey QR code, then the closing slide."
+          }
+        ]
+      },
+      "withheld": "Material withheld under the archive's privacy rules: participants' names, details about young participants, family circumstances, relationships between participants, biographical and professional detail, the names of people who were not present and could not consent, and any detail that could identify a participant or a person who was not present.",
+      "provenance": {
+        "source": "the meeting recording transcript and the chat log",
+        "extractedOn": "2026-12-06",
+        "reviewedBy": "Hezekiah Jenkins"
+      }
     }
   ]
 }
