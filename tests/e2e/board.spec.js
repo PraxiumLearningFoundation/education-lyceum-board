@@ -1,5 +1,7 @@
 // @ts-check
 const { test, expect } = require('@playwright/test');
+// The record count comes from the archive itself, so adding a gathering never breaks a test.
+const RECORDS = require('../../data/lyceum.json').inquiries.length;
 
 const DEMOCRACY = '2026-10-04-democracy';
 const ATTENTION = '2026-11-01-kids-attention';
@@ -41,29 +43,29 @@ const cards = (page) => page.locator('#app a[href^="#/inquiry/"]');
 const card = (page, id) => page.locator(`#app a[href="#/inquiry/${id}"]`);
 const search = (page) => page.getByRole('searchbox');
 
-test('the board loads and lists all 16 records', async ({ page }) => {
+test('the board loads and lists every record', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1, name: 'The Lyceum' })).toBeVisible();
-  await expect(cards(page)).toHaveCount(16);
-  await expect(page.getByText('16 of 16 gatherings')).toBeVisible();
+  await expect(cards(page)).toHaveCount(RECORDS);
+  await expect(page.getByText(`${RECORDS} of ${RECORDS} gatherings`)).toBeVisible();
 });
 
 test('search filters the board', async ({ page }) => {
   await page.goto('/');
   await search(page).fill('democracy');
   await expect(card(page, DEMOCRACY)).toBeVisible();
-  await expect(cards(page)).not.toHaveCount(16);
+  await expect(cards(page)).not.toHaveCount(RECORDS);
 
   await search(page).fill('attention');
   await expect(card(page, ATTENTION)).toBeVisible();
-  await expect(cards(page)).not.toHaveCount(16);
+  await expect(cards(page)).not.toHaveCount(RECORDS);
 
   await search(page).fill('zzqxnotaword');
   await expect(cards(page)).toHaveCount(0);
   await expect(page.getByText('No single gathering mentions all of these.')).toBeVisible();
 
   await search(page).fill('');
-  await expect(cards(page)).toHaveCount(16);
+  await expect(cards(page)).toHaveCount(RECORDS);
 });
 
 test('a record shows its six sections, quote and storyboard', async ({ page }) => {
@@ -123,22 +125,22 @@ test('deep links survive a reload, and back returns to the board', async ({ page
   await page.reload();
   await expect(page.getByRole('heading', { level: 1 })).toContainText("kids' attention");
   await page.getByRole('link', { name: 'Back to all inquiries' }).click();
-  await expect(cards(page)).toHaveCount(16);
+  await expect(cards(page)).toHaveCount(RECORDS);
 });
 
 test('an unknown record id falls back to the board', async ({ page }) => {
   await page.goto('/#/inquiry/no-such-record');
-  await expect(cards(page)).toHaveCount(16);
+  await expect(cards(page)).toHaveCount(RECORDS);
 });
 
 test('a saved copy is shown when the archive fails after a first load [fetch-fails]', async ({ page }) => {
   await page.goto('/');
-  await expect(cards(page)).toHaveCount(16);
+  await expect(cards(page)).toHaveCount(RECORDS);
   // Abort the relative path and the canonical fallback alike.
   await page.route('**/data/lyceum.json', (r) => r.abort());
   await page.reload();
   await expect(page.getByRole('status')).toContainText('Showing a saved copy.');
-  await expect(cards(page)).toHaveCount(16);
+  await expect(cards(page)).toHaveCount(RECORDS);
 });
 
 test('with no saved copy the failure is explained [fetch-fails]', async ({ page }) => {

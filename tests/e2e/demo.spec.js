@@ -2,10 +2,12 @@
 // Demo recordings, not assertions of record. Run with "npm run test:e2e:demo";
 // the videos land in test-results/ and are never committed.
 const { test, expect } = require('@playwright/test');
+// The record count comes from the archive itself, so adding a gathering never breaks a test.
+const RECORDS = require('../../data/lyceum.json').inquiries.length;
 
 test('browse, search, open the democracy record and follow a timestamp', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('#app a[href^="#/inquiry/"]')).toHaveCount(16);
+  await expect(page.locator('#app a[href^="#/inquiry/"]')).toHaveCount(RECORDS);
   await page.mouse.wheel(0, 600);
   await page.waitForTimeout(800);
   await page.mouse.wheel(0, -600);
